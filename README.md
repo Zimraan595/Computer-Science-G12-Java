@@ -12,6 +12,8 @@ $n = 0; while ($true) { if (git status --porcelain) { git add -A; git commit -q 
 **To stop:** click in the terminal and press `Ctrl+C`, then run:
 
 ```powershell
+git add .
+git commit -a -m "Final Session Commit"
 git push
 ```
 
