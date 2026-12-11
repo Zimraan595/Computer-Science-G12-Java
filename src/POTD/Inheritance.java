@@ -36,7 +36,14 @@ class Person
         this.address = address;
     }
 
-    
+    @Override
+    public String toString() {
+        return "Person{" +
+                "name='" + name + '\'' +
+                ", age=" + age +
+                ", address='" + address + '\'' +
+                '}';
+    }
 }
 
 // How can we make the Student class inherit from class Person?
@@ -64,9 +71,11 @@ public class Inheritance
 {
     public static void main(String[] args)
     {
-        Student2 s = new Student2();
+        Student2 s = new Student2("Aditya", 34, "34 millrose ave", 7394, 11.9);
         System.out.println(s instanceof Student2);
         System.out.println(s instanceof Person);
+
+        System.out.println(s);
 
     }
 }
