@@ -9,6 +9,13 @@ class Person
 class Student2 extends Person
 {
     private int id;
+    private int gpa;
+
+    Student2(String name, int age, String address, int id, double gpa) {
+        super(name, age, address);
+        this.id = id;
+        this.
+    }
 }
 
 public class Inheritance
